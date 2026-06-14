@@ -73,5 +73,4 @@ From there, you can:
 1. Use `POST /resources/` to create a new bookable item (e.g., a meeting room).
 2. Use `POST /reservations/` to book time slots and test the overlap-prevention logic in real-time.
 
-## 👨‍💻 About
-Developed with a focus on robust software engineering, secure code architecture, and competitive algorithmic performance.
+
